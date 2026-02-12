@@ -93,8 +93,7 @@ I’m passionate about connecting **deep technical structure** with **real-world
 ## 🚀 Selected Work & Projects
 
 - **Cognita** — Intelligent meeting and knowledge platform  
-- **LearnConnect** — Online tutoring and education ecosystem  
-- **Fit-Snack** — Data-driven startup concept and planning  
+- **Goha** — Online Restaurant Ordering Management System  
 - **Multi-Site Inventory Management System** — Distributed data and reporting application  
 
 ---
