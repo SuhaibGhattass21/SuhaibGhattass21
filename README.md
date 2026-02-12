@@ -17,7 +17,7 @@
   <a href="https://etherealtech.netlify.app/">
     <img src="https://img.shields.io/badge/Portfolio-etherealtech.netlify.app-4E69C8?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/suhaib-ghattass-b9576b352/">
+  <a href="www.linkedin.com/in/suhaib-ghattass-990648387">
     <img src="https://img.shields.io/badge/LinkedIn-Suhaib%20Ghattass-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:youremail@example.com">
