@@ -7,8 +7,8 @@
 </h1>
 
 <p align="center">
-  <strong>Backend Engineer | Database Architect | Systems Programmer</strong><br/>
-  <em>Crafting scalable systems with clarity, precision and performance.</em>
+  <strong>Backend Engineer | Database Architect | Systems Builder</strong><br/>
+  <em>Designing scalable platforms, intelligent systems, and well-structured software.</em>
 </p>
 
 <hr/>
@@ -33,12 +33,18 @@
 <tr>
 <td width="60%">
 
-I'm <strong>Suhaib Ghattass</strong>, a backend developer and database engineer based in <strong>Egypt</strong> with a sharp eye for <strong>system analysis and design</strong>. As the co-founder of <strong>Ethereal</strong>, I focus on building scalable, maintainable, and well-architected backend systems and cloud-ready infrastructure.
+I'm <strong>Suhaib Ghattass</strong>, a backend engineer and database architect based in <strong>Egypt</strong>, focused on building <strong>scalable, reliable, and thoughtfully designed systems</strong>.
 
-My work is about bridging the gap between software design and real-world functionality — whether it's crafting API-first architectures, designing relational schemas, or optimizing complex query flows.
+As the co-founder of <strong>Ethereal</strong>, my work centers around:
+
+- Backend architecture and API design  
+- Relational data modeling and query optimization  
+- Modular and distributed system design  
+- Translating complex ideas into clear, maintainable software  
+
+I’m passionate about connecting **deep technical structure** with **real-world usability**, contributing to platforms in education, intelligent collaboration, and data-driven applications.
 
 </td>
-
 </tr>
 </table>
 
@@ -47,28 +53,48 @@ My work is about bridging the gap between software design and real-world functio
 ## 🧠 Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,nextjs,typescript,mongodb,postgresql,postman,docker,aws,git,github" />
+  <img src="https://skillicons.dev/icons?i=dotnet,cs,nodejs,nestjs,typescript,postgres,mongodb,docker,git,github,postman" />
 </div>
 
 <details>
-<summary><strong>📦 Backend Development</strong></summary>
+<summary><strong>📦 Backend Engineering</strong></summary>
 
-- Microservices Architecture with NestJS  
-- RESTful API Design & Authentication  
-- Database Modeling & Query Optimization  
-- CI/CD with Docker & AWS  
+- ASP.NET Core & .NET Web API  
+- NestJS and modular service architectures  
+- REST, GraphQL, authentication, and role-based access  
+- Multi-layer application design and clean architecture  
+- CI/CD workflows and containerized development  
 
 </details>
 
 <details>
-<summary><strong>⚙️ Systems Programming</strong></summary>
+<summary><strong>🗄️ Databases & Data Design</strong></summary>
 
-- Nest for scalable microservices architecture 
-- Low-level systems design & memory optimization  
-- Distributed systems and event-driven patterns
-- RESTful & GraphQL APIs with authentication and RBAC 
+- PostgreSQL schema architecture and performance tuning  
+- SQL Server and structured data systems  
+- MongoDB for flexible document storage  
+- Indexing strategies, query optimization, and reporting design  
 
 </details>
+
+<details>
+<summary><strong>⚙️ Systems & Software Design</strong></summary>
+
+- Service boundaries and scalable application structure  
+- Event-driven and modular design patterns  
+- Observability, maintainability, and long-term evolution  
+- Developer tooling and backend automation  
+
+</details>
+
+---
+
+## 🚀 Selected Work & Projects
+
+- **Cognita** — Intelligent meeting and knowledge platform  
+- **LearnConnect** — Online tutoring and education ecosystem  
+- **Fit-Snack** — Data-driven startup concept and planning  
+- **Multi-Site Inventory Management System** — Distributed data and reporting application  
 
 ---
 
@@ -85,10 +111,10 @@ My work is about bridging the gap between software design and real-world functio
 
 I'm open to:
 
-- 📦 Backend/API development collaborations  
-- 🧠 System analysis and schema design  
-- 🧪 Code reviews or database optimization  
-- 🛠️ Dev tooling and backend automation ideas  
+- 🏗️ Backend architecture and system design  
+- 🧠 Database modeling and performance improvement  
+- 🔍 Technical analysis and platform structuring  
+- 🚀 Early-stage product engineering and strategy  
 
 ---
 
