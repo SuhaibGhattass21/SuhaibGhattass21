@@ -7,7 +7,7 @@
 </h1>
 
 <p align="center">
-  <strong>Backend Engineer | Database Architect | Systems Builder</strong><br/>
+  <strong>Backend Engineer | Database Architect | System Designer</strong><br/>
   <em>Designing scalable platforms, intelligent systems, and well-structured software.</em>
 </p>
 
