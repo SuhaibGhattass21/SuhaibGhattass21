@@ -1,123 +1,142 @@
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:3457D5&height=140&section=header"/>
 </div>
 
-<h1 align="center">
-  Suhaib Ghattass
-</h1>
+<h1 align="center">Suhaib Ghattass</h1>
 
 <p align="center">
-  <strong>Backend Engineer | Database Architect | System Designer</strong><br/>
-  <em>Designing scalable platforms, intelligent systems, and well-structured software.</em>
+  <strong>Technical & Product Manager | Software Architect | Co-Founder at Ethereal</strong>
 </p>
 
-<hr/>
+<p align="center">
+  Bridging business strategy, product development, and software engineering to build reliable digital products.
+</p>
 
 <p align="center">
   <a href="https://etherealtech.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-etherealtech.netlify.app-4E69C8?style=for-the-badge&logo=vercel&logoColor=white" />
+    <img src="https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
   <a href="https://www.linkedin.com/in/suhaib-ghattass-990648387">
-    <img src="https://img.shields.io/badge/LinkedIn-Suhaib%20Ghattass-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:suhaibghattass@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
 
+---
+
+## About Me
+
+I'm a Technical and Product Manager, Software Architect, and Co-Founder of Ethereal Software Solutions, based in Egypt.
+
+I work at the intersection of business, technology, and product development, transforming complex business requirements into structured, scalable, and maintainable software products.
+
+My engineering background enables me to approach product decisions with a strong understanding of architectural constraints, technical feasibility, operational complexity, and long-term maintainability.
+
+My work spans the entire product lifecycle — from discovery and requirements engineering to architecture, implementation, testing, release readiness, and continuous improvement.
 
 ---
 
-## 👋 Who Am I?
+## Areas of Expertise
 
-<table>
-<tr>
-<td width="60%">
+### Product Management
 
-I'm <strong>Suhaib Ghattass</strong>, a backend engineer and database architect based in <strong>Egypt</strong>, focused on building <strong>scalable, reliable, and thoughtfully designed systems</strong>.
+- Product discovery and requirements engineering
+- Business analysis and operational workflow design
+- BRDs, PRDs, product roadmaps, and acceptance criteria
+- Feature prioritization and release planning
+- Product validation and market readiness
 
-As the co-founder of <strong>Ethereal</strong>, my work centers around:
+### Technical Management
 
-- Backend architecture and API design  
-- Relational data modeling and query optimization  
-- Modular and distributed system design  
-- Translating complex ideas into clear, maintainable software  
+- Engineering planning and technical decision-making
+- Architecture reviews and implementation oversight
+- Technical documentation and development standards
+- Quality assurance and release management
+- Technical debt, risk, and dependency management
 
-I’m passionate about connecting **deep technical structure** with **real-world usability**, contributing to platforms in education, intelligent collaboration, and data-driven applications.
+### Software Architecture & Engineering
 
-</td>
-</tr>
-</table>
+- Modular monolith and distributed system architecture
+- Multi-tenant SaaS platforms
+- Backend engineering and API design
+- Database architecture and transactional integrity
+- Authentication, authorization, and RBAC
+- System integrations and event-driven architecture
 
 ---
 
-## 🧠 Tech Stack
+## Technologies & Tools
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=dotnet,cs,nodejs,nestjs,typescript,postgres,mongodb,docker,git,github,postman" />
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,ts,dotnet,cs,postgres,mongodb,redis,docker,aws,git,github,postman&perline=7"/>
 </div>
 
-<details>
-<summary><strong>📦 Backend Engineering</strong></summary>
+<br/>
 
-- ASP.NET Core & .NET Web API  
-- NestJS and modular service architectures  
-- REST, GraphQL, authentication, and role-based access  
-- Multi-layer application design and clean architecture  
-- CI/CD workflows and containerized development  
-
-</details>
-
-<details>
-<summary><strong>🗄️ Databases & Data Design</strong></summary>
-
-- PostgreSQL schema architecture and performance tuning  
-- SQL Server and structured data systems  
-- MongoDB for flexible document storage  
-- Indexing strategies, query optimization, and reporting design  
-
-</details>
-
-<details>
-<summary><strong>⚙️ Systems & Software Design</strong></summary>
-
-- Service boundaries and scalable application structure  
-- Event-driven and modular design patterns  
-- Observability, maintainability, and long-term evolution  
-- Developer tooling and backend automation  
-
-</details>
+| Area | Technologies & Practices |
+|:---|:---|
+| Backend | Node.js, NestJS, TypeScript, ASP.NET Core |
+| Databases | PostgreSQL, MongoDB, SQL Server, Redis |
+| Architecture | Clean Architecture, Modular Systems, Multi-tenancy |
+| Integrations | REST APIs, WebSockets, Message Queues, OpenAPI |
+| Infrastructure | Docker, AWS, CI/CD, Cloud Deployment |
+| Engineering | Git, Automated Testing, Technical Documentation |
 
 ---
 
-## 🚀 Selected Work & Projects
+## Selected Product Experience
 
-- **Cognita** — Intelligent meeting and knowledge platform  
-- **Goha** — Online Restaurant Ordering Management System  
-- **Multi-Site Inventory Management System** — Distributed data and reporting application  
+| Product | Overview |
+|:---|:---|
+| **Dayf** | Property management and hospitality operations platform |
+| **Restoza** | Restaurant operations and financial management platform |
+| **Hoqooq** | Digital legal services and management platform |
+| **Cognita** | AI-powered meeting intelligence and collaboration platform |
+
+My broader product experience includes enterprise management systems, automotive service platforms, e-commerce operations, and workflow automation.
 
 ---
 
-## 📈 GitHub Stats
+## My Approach
+
+I believe successful software products require more than working code. They require a clear business model, well-defined requirements, thoughtful architecture, and disciplined execution.
+
+My approach focuses on:
+
+- Understanding the business before designing the system.
+- Establishing clear requirements before implementation.
+- Selecting technology based on actual product needs.
+- Designing for maintainability without unnecessary complexity.
+- Connecting technical decisions to measurable product outcomes.
+
+---
+
+## GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SuhaibGhattass21&show_icons=true&theme=radical&hide_border=true&rank_icon=github&count_private=true" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SuhaibGhattass21&layout=compact&theme=radical&hide_border=true&langs_count=8" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=SuhaibGhattass21&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&count_private=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SuhaibGhattass21&layout=compact&theme=github_dark&hide_border=true&langs_count=8" height="165"/>
 </div>
 
 ---
 
-## 🤝 Let's Collaborate
+## Let's Connect
 
-I'm open to:
+I'm interested in collaborating on:
 
-- 🏗️ Backend architecture and system design  
-- 🧠 Database modeling and performance improvement  
-- 🔍 Technical analysis and platform structuring  
-- 🚀 Early-stage product engineering and strategy  
+- Product strategy and development
+- Software architecture and technical consulting
+- Enterprise platforms and SaaS products
+- Digital transformation and workflow automation
+- Early-stage technology ventures
 
----
+<p align="center">
+  <strong>Clear product direction. Sound architecture. Disciplined execution.</strong>
+</p>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:3457D5&height=100&section=footer"/>
 </div>
